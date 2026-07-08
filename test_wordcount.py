@@ -21,3 +21,7 @@ def test_strips_punctuation():
 
 def test_empty_string():
     assert word_count("") == {}
+
+
+def test_punctuation_only_string():
+    assert word_count("... !? ,,,") == {}
