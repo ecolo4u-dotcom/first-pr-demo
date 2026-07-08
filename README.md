@@ -1,6 +1,6 @@
 # first-pr-demo
 
-A tiny word-counting utility, used to practice openning a first pull request.
+A tiny word-counting utility, used to practice opening a first pull request.
 
 ## Usage
 
